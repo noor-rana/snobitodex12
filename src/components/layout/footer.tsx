@@ -4,17 +4,17 @@ import { APP_NAME, SOCIAL_LINKS } from "@/lib/constants";
 
 const footerLinks = {
   Protocol: [
-    { label: "Swap", href: "/swap" },
-    { label: "Liquidity", href: "/liquidity" },
-    { label: "Farms", href: "/farms" },
-    { label: "Staking", href: "/staking" },
-    { label: "Analytics", href: "/analytics" },
+    { label: "Swap", href: "/swap", external: false },
+    { label: "Liquidity", href: "/liquidity", external: false },
+    { label: "Farms", href: "/farms", external: false },
+    { label: "Staking", href: "/staking", external: false },
+    { label: "Analytics", href: "/analytics", external: false },
   ],
   Resources: [
     { label: "Documentation", href: SOCIAL_LINKS.docs, external: true },
     { label: "GitHub", href: SOCIAL_LINKS.github, external: true },
-    { label: "Token Explorer", href: "/tokens" },
-    { label: "Portfolio", href: "/portfolio" },
+    { label: "Token Explorer", href: "/tokens", external: false },
+    { label: "Portfolio", href: "/portfolio", external: false },
   ],
   Support: [
     { label: "Terms of Service", href: "/terms", external: false },
